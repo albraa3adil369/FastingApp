@@ -1,0 +1,508 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C133FC82D77956000EB8E1B /* FastingInformations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C133FC72D77956000EB8E1B /* FastingInformations.swift */; };
+		9C133FCA2D77A1F100EB8E1B /* FastInfoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C133FC92D77A1F100EB8E1B /* FastInfoDetailView.swift */; };
+		9C133FCC2D798DC400EB8E1B /* FastInfoSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C133FCB2D798DC400EB8E1B /* FastInfoSectionView.swift */; };
+		9C133FCF2D7A4D0600EB8E1B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C133FCE2D7A4D0600EB8E1B /* SettingsView.swift */; };
+		9C133FD12D7CD72600EB8E1B /* SunriseSunsetManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C133FD02D7CD72600EB8E1B /* SunriseSunsetManager.swift */; };
+		9C133FD52D7CF4BB00EB8E1B /* Solar in Frameworks */ = {isa = PBXBuildFile; productRef = 9C133FD42D7CF4BB00EB8E1B /* Solar */; };
+		9C2477C02D71052D00C88CF0 /* ProfileImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477BF2D71052D00C88CF0 /* ProfileImageView.swift */; };
+		9C2477C22D71066E00C88CF0 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477C12D71066E00C88CF0 /* ProfileView.swift */; };
+		9C2477C42D72443600C88CF0 /* HeightPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477C32D72443600C88CF0 /* HeightPickerView.swift */; };
+		9C2477C62D72529400C88CF0 /* WeightPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477C52D72529400C88CF0 /* WeightPickerView.swift */; };
+		9C2477C82D72609D00C88CF0 /* MeasurementSystemPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477C72D72609D00C88CF0 /* MeasurementSystemPickerView.swift */; };
+		9C2477CA2D739CD100C88CF0 /* GenderPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477C92D739CD100C88CF0 /* GenderPickerView.swift */; };
+		9C2477CC2D73AA4D00C88CF0 /* BirthDatePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477CB2D73AA4D00C88CF0 /* BirthDatePickerView.swift */; };
+		9C2477CE2D74FEE600C88CF0 /* PersonalDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477CD2D74FEE500C88CF0 /* PersonalDetailsView.swift */; };
+		9C2477D02D750AC100C88CF0 /* ImageStorageHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2477CF2D750AC100C88CF0 /* ImageStorageHelper.swift */; };
+		9C5033F12D6DE5F20097BB0B /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5033F02D6DE5F20097BB0B /* PersistenceController.swift */; };
+		9C5033F42D6DF0E80097BB0B /* FastingDataModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 9C5033F22D6DF0E80097BB0B /* FastingDataModel.xcdatamodeld */; };
+		9C5033F72D6DF1C60097BB0B /* FastingPlan+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5033F52D6DF1C60097BB0B /* FastingPlan+CoreDataClass.swift */; };
+		9C5033F82D6DF1C60097BB0B /* FastingPlan+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5033F62D6DF1C60097BB0B /* FastingPlan+CoreDataProperties.swift */; };
+		9CE77AB62D66B9D200376706 /* FastingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AB52D66B9D200376706 /* FastingAppApp.swift */; };
+		9CE77AB82D66B9D200376706 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AB72D66B9D200376706 /* ContentView.swift */; };
+		9CE77ABA2D66B9D300376706 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CE77AB92D66B9D300376706 /* Assets.xcassets */; };
+		9CE77ABD2D66B9D300376706 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CE77ABC2D66B9D300376706 /* Preview Assets.xcassets */; };
+		9CE77AC42D66BB7E00376706 /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AC32D66BB7E00376706 /* ProgressRing.swift */; };
+		9CE77AC62D66C67300376706 /* FastingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AC52D66C67300376706 /* FastingManager.swift */; };
+		9CE77AEA2D6BC7CC00376706 /* CustomPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AE92D6BC7CC00376706 /* CustomPlanView.swift */; };
+		9CE77AEC2D6BCE9C00376706 /* FastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE77AEB2D6BCE9B00376706 /* FastView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9C133FC72D77956000EB8E1B /* FastingInformations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingInformations.swift; sourceTree = "<group>"; };
+		9C133FC92D77A1F100EB8E1B /* FastInfoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastInfoDetailView.swift; sourceTree = "<group>"; };
+		9C133FCB2D798DC400EB8E1B /* FastInfoSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastInfoSectionView.swift; sourceTree = "<group>"; };
+		9C133FCE2D7A4D0600EB8E1B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9C133FD02D7CD72600EB8E1B /* SunriseSunsetManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunriseSunsetManager.swift; sourceTree = "<group>"; };
+		9C133FD22D7CE37E00EB8E1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9C2477BF2D71052D00C88CF0 /* ProfileImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileImageView.swift; sourceTree = "<group>"; };
+		9C2477C12D71066E00C88CF0 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		9C2477C32D72443600C88CF0 /* HeightPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeightPickerView.swift; sourceTree = "<group>"; };
+		9C2477C52D72529400C88CF0 /* WeightPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightPickerView.swift; sourceTree = "<group>"; };
+		9C2477C72D72609D00C88CF0 /* MeasurementSystemPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasurementSystemPickerView.swift; sourceTree = "<group>"; };
+		9C2477C92D739CD100C88CF0 /* GenderPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenderPickerView.swift; sourceTree = "<group>"; };
+		9C2477CB2D73AA4D00C88CF0 /* BirthDatePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthDatePickerView.swift; sourceTree = "<group>"; };
+		9C2477CD2D74FEE500C88CF0 /* PersonalDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalDetailsView.swift; sourceTree = "<group>"; };
+		9C2477CF2D750AC100C88CF0 /* ImageStorageHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStorageHelper.swift; sourceTree = "<group>"; };
+		9C5033F02D6DE5F20097BB0B /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		9C5033F32D6DF0E80097BB0B /* FastingDataModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FastingDataModel.xcdatamodel; sourceTree = "<group>"; };
+		9C5033F52D6DF1C60097BB0B /* FastingPlan+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FastingPlan+CoreDataClass.swift"; sourceTree = "<group>"; };
+		9C5033F62D6DF1C60097BB0B /* FastingPlan+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FastingPlan+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		9CE77AB22D66B9D200376706 /* FastingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FastingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CE77AB52D66B9D200376706 /* FastingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingAppApp.swift; sourceTree = "<group>"; };
+		9CE77AB72D66B9D200376706 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9CE77AB92D66B9D300376706 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9CE77ABC2D66B9D300376706 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9CE77AC32D66BB7E00376706 /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		9CE77AC52D66C67300376706 /* FastingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingManager.swift; sourceTree = "<group>"; };
+		9CE77AE92D6BC7CC00376706 /* CustomPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomPlanView.swift; sourceTree = "<group>"; };
+		9CE77AEB2D6BCE9B00376706 /* FastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9CE77AAF2D66B9D200376706 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C133FD52D7CF4BB00EB8E1B /* Solar in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C133FC62D77954100EB8E1B /* Fasting Informations */ = {
+			isa = PBXGroup;
+			children = (
+				9C133FC72D77956000EB8E1B /* FastingInformations.swift */,
+				9C133FC92D77A1F100EB8E1B /* FastInfoDetailView.swift */,
+				9C133FCB2D798DC400EB8E1B /* FastInfoSectionView.swift */,
+			);
+			path = "Fasting Informations";
+			sourceTree = "<group>";
+		};
+		9C133FCD2D7A4CF700EB8E1B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9C133FCE2D7A4D0600EB8E1B /* SettingsView.swift */,
+				9C133FD02D7CD72600EB8E1B /* SunriseSunsetManager.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		9C2477BE2D71050500C88CF0 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				9C133FCD2D7A4CF700EB8E1B /* Settings */,
+				9C2477BF2D71052D00C88CF0 /* ProfileImageView.swift */,
+				9C2477C12D71066E00C88CF0 /* ProfileView.swift */,
+				9C2477C32D72443600C88CF0 /* HeightPickerView.swift */,
+				9C2477C52D72529400C88CF0 /* WeightPickerView.swift */,
+				9C2477C72D72609D00C88CF0 /* MeasurementSystemPickerView.swift */,
+				9C2477C92D739CD100C88CF0 /* GenderPickerView.swift */,
+				9C2477CB2D73AA4D00C88CF0 /* BirthDatePickerView.swift */,
+				9C2477CD2D74FEE500C88CF0 /* PersonalDetailsView.swift */,
+				9C2477CF2D750AC100C88CF0 /* ImageStorageHelper.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		9CE77AA92D66B9D200376706 = {
+			isa = PBXGroup;
+			children = (
+				9C5033F52D6DF1C60097BB0B /* FastingPlan+CoreDataClass.swift */,
+				9C5033F62D6DF1C60097BB0B /* FastingPlan+CoreDataProperties.swift */,
+				9CE77AB42D66B9D200376706 /* FastingApp */,
+				9CE77AB32D66B9D200376706 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9CE77AB32D66B9D200376706 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9CE77AB22D66B9D200376706 /* FastingApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9CE77AB42D66B9D200376706 /* FastingApp */ = {
+			isa = PBXGroup;
+			children = (
+				9C133FD22D7CE37E00EB8E1B /* Info.plist */,
+				9C133FC62D77954100EB8E1B /* Fasting Informations */,
+				9C2477BE2D71050500C88CF0 /* Profile */,
+				9CE77AB52D66B9D200376706 /* FastingAppApp.swift */,
+				9C5033F02D6DE5F20097BB0B /* PersistenceController.swift */,
+				9CE77AB72D66B9D200376706 /* ContentView.swift */,
+				9CE77AC32D66BB7E00376706 /* ProgressRing.swift */,
+				9CE77AB92D66B9D300376706 /* Assets.xcassets */,
+				9CE77ABB2D66B9D300376706 /* Preview Content */,
+				9CE77AC52D66C67300376706 /* FastingManager.swift */,
+				9CE77AE92D6BC7CC00376706 /* CustomPlanView.swift */,
+				9CE77AEB2D6BCE9B00376706 /* FastView.swift */,
+				9C5033F22D6DF0E80097BB0B /* FastingDataModel.xcdatamodeld */,
+			);
+			path = FastingApp;
+			sourceTree = "<group>";
+		};
+		9CE77ABB2D66B9D300376706 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9CE77ABC2D66B9D300376706 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9CE77AB12D66B9D200376706 /* FastingApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CE77AC02D66B9D300376706 /* Build configuration list for PBXNativeTarget "FastingApp" */;
+			buildPhases = (
+				9CE77AAE2D66B9D200376706 /* Sources */,
+				9CE77AAF2D66B9D200376706 /* Frameworks */,
+				9CE77AB02D66B9D200376706 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FastingApp;
+			packageProductDependencies = (
+				9C133FD42D7CF4BB00EB8E1B /* Solar */,
+			);
+			productName = FastingApp;
+			productReference = 9CE77AB22D66B9D200376706 /* FastingApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CE77AAA2D66B9D200376706 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					9CE77AB12D66B9D200376706 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 9CE77AAD2D66B9D200376706 /* Build configuration list for PBXProject "FastingApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9CE77AA92D66B9D200376706;
+			packageReferences = (
+				9C133FD32D7CF4BB00EB8E1B /* XCRemoteSwiftPackageReference "Solar" */,
+			);
+			productRefGroup = 9CE77AB32D66B9D200376706 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9CE77AB12D66B9D200376706 /* FastingApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9CE77AB02D66B9D200376706 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CE77ABD2D66B9D300376706 /* Preview Assets.xcassets in Resources */,
+				9CE77ABA2D66B9D300376706 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9CE77AAE2D66B9D200376706 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C2477C62D72529400C88CF0 /* WeightPickerView.swift in Sources */,
+				9C133FCF2D7A4D0600EB8E1B /* SettingsView.swift in Sources */,
+				9C2477CE2D74FEE600C88CF0 /* PersonalDetailsView.swift in Sources */,
+				9C133FCC2D798DC400EB8E1B /* FastInfoSectionView.swift in Sources */,
+				9C2477CC2D73AA4D00C88CF0 /* BirthDatePickerView.swift in Sources */,
+				9C5033F72D6DF1C60097BB0B /* FastingPlan+CoreDataClass.swift in Sources */,
+				9C2477D02D750AC100C88CF0 /* ImageStorageHelper.swift in Sources */,
+				9C133FC82D77956000EB8E1B /* FastingInformations.swift in Sources */,
+				9C5033F82D6DF1C60097BB0B /* FastingPlan+CoreDataProperties.swift in Sources */,
+				9CE77AEA2D6BC7CC00376706 /* CustomPlanView.swift in Sources */,
+				9CE77AB82D66B9D200376706 /* ContentView.swift in Sources */,
+				9C2477C22D71066E00C88CF0 /* ProfileView.swift in Sources */,
+				9CE77AB62D66B9D200376706 /* FastingAppApp.swift in Sources */,
+				9C2477C02D71052D00C88CF0 /* ProfileImageView.swift in Sources */,
+				9C5033F42D6DF0E80097BB0B /* FastingDataModel.xcdatamodeld in Sources */,
+				9C2477C82D72609D00C88CF0 /* MeasurementSystemPickerView.swift in Sources */,
+				9CE77AC62D66C67300376706 /* FastingManager.swift in Sources */,
+				9C2477C42D72443600C88CF0 /* HeightPickerView.swift in Sources */,
+				9CE77AC42D66BB7E00376706 /* ProgressRing.swift in Sources */,
+				9C133FCA2D77A1F100EB8E1B /* FastInfoDetailView.swift in Sources */,
+				9C133FD12D7CD72600EB8E1B /* SunriseSunsetManager.swift in Sources */,
+				9CE77AEC2D6BCE9C00376706 /* FastView.swift in Sources */,
+				9C5033F12D6DE5F20097BB0B /* PersistenceController.swift in Sources */,
+				9C2477CA2D739CD100C88CF0 /* GenderPickerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9CE77ABE2D66B9D300376706 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9CE77ABF2D66B9D300376706 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9CE77AC12D66B9D300376706 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FastingApp/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FastingApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to determine sunrise/sunset times";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albraa.FastingApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9CE77AC22D66B9D300376706 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FastingApp/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FastingApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to determine sunrise/sunset times";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albraa.FastingApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9CE77AAD2D66B9D200376706 /* Build configuration list for PBXProject "FastingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CE77ABE2D66B9D300376706 /* Debug */,
+				9CE77ABF2D66B9D300376706 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9CE77AC02D66B9D300376706 /* Build configuration list for PBXNativeTarget "FastingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CE77AC12D66B9D300376706 /* Debug */,
+				9CE77AC22D66B9D300376706 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9C133FD32D7CF4BB00EB8E1B /* XCRemoteSwiftPackageReference "Solar" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ceek/Solar.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9C133FD42D7CF4BB00EB8E1B /* Solar */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9C133FD32D7CF4BB00EB8E1B /* XCRemoteSwiftPackageReference "Solar" */;
+			productName = Solar;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		9C5033F22D6DF0E80097BB0B /* FastingDataModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				9C5033F32D6DF0E80097BB0B /* FastingDataModel.xcdatamodel */,
+			);
+			currentVersion = 9C5033F32D6DF0E80097BB0B /* FastingDataModel.xcdatamodel */;
+			name = FastingDataModel.xcdatamodeld;
+			path = "/Users/albraaadil/Documents/Mac Data/projects/MARKON CS/FastingApp/FastingApp/FastingDataModel.xcdatamodeld";
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 9CE77AAA2D66B9D200376706 /* Project object */;
+}

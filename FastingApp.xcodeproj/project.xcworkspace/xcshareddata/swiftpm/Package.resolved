@@ -1,0 +1,15 @@
+{
+  "originHash" : "820d5dfa14594e8aa9aa477498c1f2b50109c351e4134332c9d75ede18dbfa9e",
+  "pins" : [
+    {
+      "identity" : "solar",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ceek/Solar.git",
+      "state" : {
+        "revision" : "c2b96f2d5fb7f835b91cefac5e83101f54643901",
+        "version" : "3.0.1"
+      }
+    }
+  ],
+  "version" : 3
+}
